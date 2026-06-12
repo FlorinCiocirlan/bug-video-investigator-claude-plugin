@@ -1,0 +1,18 @@
+{
+  "name": "bug-video-tools",
+  "description": "Developer debugging tools for investigating local bug recordings with Claude Code.",
+  "owner": {
+    "name": "FlorinCiocirlan"
+  },
+  "plugins": [
+    {
+      "name": "bug-video-investigator",
+      "source": "./plugins/bug-video-investigator",
+      "description": "Investigate bug screen recordings locally with ffmpeg scene extraction and systematic repo debugging.",
+      "version": "0.1.0",
+      "author": {
+        "name": "FlorinCiocirlan"
+      }
+    }
+  ]
+}

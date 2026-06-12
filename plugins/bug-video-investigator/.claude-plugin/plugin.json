@@ -1,0 +1,21 @@
+{
+  "name": "bug-video-investigator",
+  "displayName": "Bug Video Investigator",
+  "version": "0.1.0",
+  "description": "Analyze local bug screen recordings, extract visual evidence, inspect the current repo, and return a systematic debugging report without editing code.",
+  "author": {
+    "name": "FlorinCiocirlan"
+  },
+  "repository": "https://github.com/FlorinCiocirlan/bug-video-investigator-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "debugging",
+    "video",
+    "mcp",
+    "ffmpeg",
+    "screen-recording"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
+
